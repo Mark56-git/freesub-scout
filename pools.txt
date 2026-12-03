@@ -133,3 +133,7 @@ https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.
 
 # gh-scout 2026-11-29 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/siyuan211/tgsub/main/clash.txt
+
+# gh-scout 2026-12-03 自动搜集 +2 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/ericyj23-pixel/clash-config/main/clash_config_2.yaml
+https://raw.githubusercontent.com/ericyj23-pixel/clash-config/main/clash_config_2_lite.yaml
