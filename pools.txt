@@ -140,3 +140,8 @@ https://raw.githubusercontent.com/ericyj23-pixel/clash-config/main/clash_config_
 
 # gh-scout 2026-12-04 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/kilib1k/Sabkivpnfree/main/subscription.txt
+
+# gh-scout 2026-12-05 自动搜集 +3 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt
+https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt
+https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vless_configs.txt
