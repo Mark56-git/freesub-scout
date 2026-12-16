@@ -149,3 +149,6 @@ https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vl
 # gh-scout 2026-12-07 自动搜集 +2 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/clash.yaml
 https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/v2ray.txt
+
+# gh-scout 2026-12-16 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/my-henry/yidunsao/main/clash-template.yaml
