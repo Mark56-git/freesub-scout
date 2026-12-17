@@ -152,3 +152,11 @@ https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/v2ray.txt
 
 # gh-scout 2026-12-16 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/my-henry/yidunsao/main/clash-template.yaml
+
+# gh-scout 2026-12-17 自动搜集 +6 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/LuYquan/urnetwork-subscription/main/flclash.yaml
+https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-all.yaml
+https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-rkn.yaml
+https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-us.yaml
+https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-vpngate-jp.yaml
+https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-vpngate.yaml
