@@ -2,8 +2,8 @@
 "summary": {
 "sources": 89,
 "total_nodes": 10000,
-"sources_nodes_sum": 45665,
-"generated": "2026-12-20 03:33 UTC"
+"sources_nodes_sum": 45852,
+"generated": "2026-12-20 09:55 UTC"
 },
 "sources": [
 {
@@ -54,9 +54,9 @@
 "line": 7,
 "file": "dl_6.sub",
 "url": "https://raw.githubusercontent.com/share-daily/node/main/clash.yaml",
-"nodes": 737,
+"nodes": 797,
 "dropped": {
-"重复": 940
+"重复": 1017
 }
 },
 {
@@ -72,27 +72,27 @@
 "line": 9,
 "file": "dl_8.sub",
 "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
-"nodes": 17,
+"nodes": 21,
 "dropped": {
-"重复": 14
+"重复": 15
 }
 },
 {
 "line": 10,
 "file": "dl_9.sub",
 "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_clash_config.yaml",
-"nodes": 2,
+"nodes": 1,
 "dropped": {
-"重复": 3
+"重复": 4
 }
 },
 {
 "line": 11,
 "file": "dl_10.sub",
 "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
-"nodes": 10,
+"nodes": 11,
 "dropped": {
-"重复": 17
+"重复": 16
 }
 },
 {
@@ -129,7 +129,7 @@
 "line": 16,
 "file": "dl_15.sub",
 "url": "https://raw.githubusercontent.com/slxkware/Vless-list/main/White%20Vless.txt",
-"nodes": 21,
+"nodes": 19,
 "dropped": {
 "重复": 1
 }
@@ -228,10 +228,10 @@
 "line": 29,
 "file": "dl_28.sub",
 "url": "https://raw.githubusercontent.com/zhangdunlong/free-v2ray-nodes/main/nodes_base64.txt",
-"nodes": 64,
+"nodes": 62,
 "dropped": {
-"ss2022加密(mihomo不兼容)": 5,
-"重复": 1
+"重复": 3,
+"ss2022加密(mihomo不兼容)": 5
 }
 },
 {
@@ -248,29 +248,29 @@
 "line": 31,
 "file": "dl_30.sub",
 "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml",
-"nodes": 751,
+"nodes": 889,
 "dropped": {
-"重复": 295,
-"ss2022加密(mihomo不兼容)": 2
+"重复": 308,
+"ss2022加密(mihomo不兼容)": 1
 }
 },
 {
 "line": 32,
 "file": "dl_31.sub",
 "url": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/v2ray.txt",
-"nodes": 523,
+"nodes": 534,
 "dropped": {
-"重复": 327,
-"ss2022加密(mihomo不兼容)": 2
+"重复": 447,
+"ss2022加密(mihomo不兼容)": 1
 }
 },
 {
 "line": 33,
 "file": "dl_32.sub",
 "url": "https://raw.githubusercontent.com/jostar1101/free-clash-sub/main/clash-merged-clean.yaml",
-"nodes": 734,
+"nodes": 718,
 "dropped": {
-"重复": 36,
+"重复": 46,
 "缺server/port": 2
 }
 },
@@ -278,7 +278,7 @@
 "line": 34,
 "file": "dl_33.sub",
 "url": "https://raw.githubusercontent.com/mingko3/socks5-clash-proxy/main/proxy.yaml",
-"nodes": 8,
+"nodes": 7,
 "dropped": {}
 },
 {
@@ -363,9 +363,9 @@
 "line": 42,
 "file": "dl_41.sub",
 "url": "https://raw.githubusercontent.com/lm705/vair/main/vless_alive.txt",
-"nodes": 9,
+"nodes": 8,
 "dropped": {
-"重复": 4
+"重复": 5
 }
 },
 {
@@ -386,9 +386,9 @@
 "line": 45,
 "file": "dl_44.sub",
 "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
-"nodes": 1712,
+"nodes": 1711,
 "dropped": {
-"重复": 82,
+"重复": 83,
 "ss2022加密(mihomo不兼容)": 1,
 "缺server/port": 1
 }
@@ -397,9 +397,9 @@
 "line": 46,
 "file": "dl_45.sub",
 "url": "https://raw.githubusercontent.com/nichecer/v2ray-node-share/main/nodes.txt",
-"nodes": 13,
+"nodes": 16,
 "dropped": {
-"重复": 40
+"重复": 37
 }
 },
 {
@@ -431,18 +431,18 @@
 "line": 50,
 "file": "dl_49.sub",
 "url": "https://raw.githubusercontent.com/aivey565/free-nodes/main/free-nodes-full.yaml",
-"nodes": 27,
+"nodes": 25,
 "dropped": {
-"重复": 3
+"重复": 5
 }
 },
 {
 "line": 51,
 "file": "dl_50.sub",
 "url": "https://raw.githubusercontent.com/aivey565/free-nodes/main/free-nodes.txt",
-"nodes": 8,
+"nodes": 7,
 "dropped": {
-"重复": 15
+"重复": 16
 }
 },
 {
@@ -505,7 +505,7 @@
 "url": "https://raw.githubusercontent.com/guo0914/Free-Node/main/clash.yaml",
 "nodes": 4,
 "dropped": {
-"重复": 22,
+"重复": 21,
 "ss2022加密(mihomo不兼容)": 1
 }
 },
@@ -513,9 +513,9 @@
 "line": 59,
 "file": "dl_58.sub",
 "url": "https://raw.githubusercontent.com/guo0914/Free-Node/main/v2ray.txt",
-"nodes": 1,
+"nodes": 3,
 "dropped": {
-"重复": 19
+"重复": 17
 }
 },
 {
@@ -545,9 +545,9 @@
 "line": 63,
 "file": "dl_62.sub",
 "url": "https://raw.githubusercontent.com/guhaoxin123/dsh-vpn/main/clash.yaml",
-"nodes": 1184,
+"nodes": 1020,
 "dropped": {
-"重复": 889
+"重复": 923
 }
 },
 {
@@ -577,18 +577,18 @@
 "line": 67,
 "file": "dl_66.sub",
 "url": "https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml",
-"nodes": 71,
+"nodes": 70,
 "dropped": {
-"重复": 79
+"重复": 80
 }
 },
 {
 "line": 68,
 "file": "dl_67.sub",
 "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-en.yaml",
-"nodes": 16,
+"nodes": 11,
 "dropped": {
-"重复": 2
+"重复": 1
 }
 },
 {
@@ -597,7 +597,7 @@
 "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries-zh.yaml",
 "nodes": 0,
 "dropped": {
-"重复": 18
+"重复": 12
 }
 },
 {
@@ -606,16 +606,16 @@
 "url": "https://raw.githubusercontent.com/yuluo688/clash-hot-countries/master/clash-hot-countries.yaml",
 "nodes": 0,
 "dropped": {
-"重复": 18
+"重复": 12
 }
 },
 {
 "line": 71,
 "file": "dl_70.sub",
 "url": "https://raw.githubusercontent.com/deakintsang/vanic-clash-subscription/main/vanic_merged.yaml",
-"nodes": 449,
+"nodes": 437,
 "dropped": {
-"重复": 343,
+"重复": 355,
 "ss2022加密(mihomo不兼容)": 1
 }
 },
@@ -623,18 +623,18 @@
 "line": 72,
 "file": "dl_71.sub",
 "url": "https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml",
-"nodes": 5,
+"nodes": 8,
 "dropped": {
-"重复": 45
+"重复": 42
 }
 },
 {
 "line": 73,
 "file": "dl_72.sub",
 "url": "https://raw.githubusercontent.com/siyuan211/tgsub/main/clash.txt",
-"nodes": 590,
+"nodes": 605,
 "dropped": {
-"重复": 1443,
+"重复": 1438,
 "ss2022加密(mihomo不兼容)": 8
 }
 },
@@ -642,9 +642,9 @@
 "line": 74,
 "file": "dl_73.sub",
 "url": "https://raw.githubusercontent.com/ericyj23-pixel/clash-config/main/clash_config_2.yaml",
-"nodes": 7896,
+"nodes": 7903,
 "dropped": {
-"重复": 782,
+"重复": 775,
 "ss2022加密(mihomo不兼容)": 333
 }
 },
@@ -661,28 +661,29 @@
 "line": 76,
 "file": "dl_75.sub",
 "url": "https://raw.githubusercontent.com/kilib1k/Sabkivpnfree/main/subscription.txt",
-"nodes": 626,
+"nodes": 490,
 "dropped": {
-"重复": 596,
-"ss2022加密(mihomo不兼容)": 33
+"重复": 609,
+"ss2022加密(mihomo不兼容)": 32
 }
 },
 {
 "line": 77,
 "file": "dl_76.sub",
 "url": "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt",
-"nodes": 25819,
+"nodes": 25965,
 "dropped": {
-"重复": 7131,
+"重复": 7090,
 "解析异常:ValueError": 17,
-"ss cipher 损坏(剔除)": 202,
-"ss2022加密(mihomo不兼容)": 440,
+"ss cipher 损坏(剔除)": 189,
+"ss2022加密(mihomo不兼容)": 427,
 "ss无密码": 7,
-"缺server/port": 100,
-"ssr base64 损坏(剔除)": 28,
+"缺server/port": 114,
+"解析异常:Error": 1,
+"ssr base64 损坏(剔除)": 32,
 "tuic无uuid": 13,
-"vless无uuid": 8,
-"vmess b64/JSON 损坏(剔除)": 252
+"vless无uuid": 7,
+"vmess b64/JSON 损坏(剔除)": 255
 }
 },
 {
@@ -691,7 +692,7 @@
 "url": "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt",
 "nodes": 0,
 "dropped": {
-"重复": 165,
+"重复": 167,
 "解析异常:ValueError": 9
 }
 },
@@ -699,28 +700,28 @@
 "line": 79,
 "file": "dl_78.sub",
 "url": "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vless_configs.txt",
-"nodes": 231,
+"nodes": 335,
 "dropped": {
-"重复": 14483,
-"vless无uuid": 12
+"重复": 14423,
+"vless无uuid": 7
 }
 },
 {
 "line": 80,
 "file": "dl_79.sub",
 "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/clash.yaml",
-"nodes": 472,
+"nodes": 504,
 "dropped": {
-"重复": 1264
+"重复": 1232
 }
 },
 {
 "line": 81,
 "file": "dl_80.sub",
 "url": "https://raw.githubusercontent.com/fanqiang123com/free-nodes/main/v2ray.txt",
-"nodes": 1050,
+"nodes": 1049,
 "dropped": {
-"重复": 862,
+"重复": 863,
 "tuic无uuid": 3,
 "ss2022加密(mihomo不兼容)": 2,
 "hy2无密码": 1
@@ -744,9 +745,9 @@
 "line": 84,
 "file": "dl_83.sub",
 "url": "https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-all.yaml",
-"nodes": 208,
+"nodes": 211,
 "dropped": {
-"重复": 653,
+"重复": 650,
 "ss2022加密(mihomo不兼容)": 2
 }
 },
@@ -792,9 +793,9 @@
 "line": 89,
 "file": "dl_88.sub",
 "url": "https://raw.githubusercontent.com/jinjin2030/mibei77/main/mibei-clash.yaml",
-"nodes": 8,
+"nodes": 12,
 "dropped": {
-"重复": 226
+"重复": 222
 }
 }
 ],
@@ -1310,6 +1311,38 @@
 4,
 4,
 4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
 5,
 5,
 5,
@@ -1513,6 +1546,11 @@
 5,
 5,
 5,
+6,
+6,
+6,
+6,
+6,
 6,
 6,
 6,
@@ -1523,7 +1561,6 @@
 6,
 6,
 7,
-7,
 8,
 8,
 8,
@@ -1534,6 +1571,7 @@
 8,
 8,
 8,
+8,
 9,
 9,
 9,
@@ -1577,8 +1615,6 @@
 10,
 10,
 10,
-11,
-11,
 11,
 11,
 11,
@@ -2220,9 +2256,6 @@
 14,
 14,
 14,
-14,
-14,
-14,
 15,
 15,
 15,
@@ -2335,8 +2368,6 @@
 16,
 16,
 16,
-16,
-16,
 17,
 17,
 17,
@@ -2814,17 +2845,17 @@
 17,
 17,
 17,
-17,
-17,
-17,
-17,
-17,
-17,
-17,
-17,
-17,
-17,
-17,
+18,
+18,
+18,
+18,
+18,
+18,
+18,
+18,
+18,
+18,
+18,
 18,
 18,
 18,
@@ -3348,6 +3379,18 @@
 18,
 18,
 18,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
+19,
 19,
 19,
 19,
@@ -4039,7 +4082,6 @@
 26,
 26,
 26,
-26,
 27,
 27,
 27,
@@ -4632,10 +4674,9 @@
 27,
 27,
 27,
-27,
-27,
-27,
-27,
+28,
+28,
+28,
 28,
 28,
 28,
@@ -4768,7 +4809,6 @@
 31,
 31,
 31,
-31,
 32,
 32,
 32,
@@ -4776,11 +4816,6 @@
 32,
 32,
 32,
-32,
-33,
-33,
-33,
-33,
 33,
 33,
 33,
@@ -5464,6 +5499,8 @@
 35,
 35,
 36,
+36,
+36,
 37,
 37,
 37,
@@ -6079,8 +6116,6 @@
 40,
 40,
 40,
-40,
-40,
 41,
 41,
 41,
@@ -6510,19 +6545,9 @@
 41,
 41,
 41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
-41,
+42,
+42,
+42,
 42,
 42,
 42,
@@ -7590,10 +7615,6 @@
 44,
 44,
 44,
-44,
-44,
-44,
-44,
 45,
 45,
 45,
@@ -8084,112 +8105,6 @@
 45,
 45,
 45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
-45,
 46,
 46,
 46,
@@ -8783,9 +8698,19 @@
 46,
 46,
 46,
-46,
-46,
-46,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
 47,
 47,
 47,
@@ -9017,6 +8942,128 @@
 47,
 47,
 47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+47,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
+48,
 48,
 48,
 48,
@@ -9486,9 +9533,6 @@
 48,
 48,
 48,
-49,
-49,
-49,
 49,
 49,
 49,
@@ -10283,6 +10327,13 @@
 51,
 51,
 51,
+51,
+51,
+51,
+52,
+52,
+52,
+52,
 52,
 52,
 52,
