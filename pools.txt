@@ -163,3 +163,6 @@ https://raw.githubusercontent.com/mingzzzz-qq/clash-subscriptions/main/clash-mi-
 
 # gh-scout 2026-12-19 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/jinjin2030/mibei77/main/mibei-clash.yaml
+
+# gh-scout 2026-12-23 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/lm705/vair/dev/vless_alive.txt
