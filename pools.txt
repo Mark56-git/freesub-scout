@@ -177,3 +177,6 @@ https://raw.githubusercontent.com/liu0615j/free-nodes-daily/main/nodes.txt
 # gh-scout 2026-12-27 自动搜集 +2 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/BS1388/SUB-USA/main/USA-Vless-%5B%40BS1388%5D.txt
 https://raw.githubusercontent.com/BS1388/SUB-USA/main/USA-Vless-%5B%40BS1388%5D_b64.txt
+
+# gh-scout 2026-12-27 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/Faer888/node-aggregator/main/clash.yaml
