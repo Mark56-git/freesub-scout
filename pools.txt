@@ -188,3 +188,6 @@ https://raw.githubusercontent.com/ches2010/free-sub/main/nodes.txt
 # gh-scout 2026-12-31 自动搜集 +2 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/lfbibi/LFBIBI-DL/main/clash.yaml
 https://raw.githubusercontent.com/en9696104-beep/hako-sub/main/hako_clash.yaml
+
+# gh-scout 2027-01-01 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/cfen24713-debug/clash-merged-subscription/main/clash.yaml
