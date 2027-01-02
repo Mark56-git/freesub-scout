@@ -191,3 +191,6 @@ https://raw.githubusercontent.com/en9696104-beep/hako-sub/main/hako_clash.yaml
 
 # gh-scout 2027-01-01 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
 https://raw.githubusercontent.com/cfen24713-debug/clash-merged-subscription/main/clash.yaml
+
+# gh-scout 2027-01-02 自动搜集 +1 源 (活跃+新仓轮转 + raw 验真)
+https://raw.githubusercontent.com/p197/clash-sub/main/clash.yaml
